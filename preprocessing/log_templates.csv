@@ -1,0 +1,1152 @@
+frequency,count
+Out of Memory: Killed process <*> (httpd).,8903
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<IP>  user=root,1597
+Out of Memory: Killed process <*> (python).,1153
+check pass; user unknown,1043
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<IP>,452
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<IP>  user=test,242
+session closed for user cyrus,231
+ALERT exited abnormally with [<*>],231
+session opened for user cyrus by (uid=<*>),231
+session opened for user news by (uid=<*>),231
+session closed for user news,231
+Out of Memory: Killed process <*> (sendmail).,230
+connection from <IP> (dslb-<*>-<*>-<*>-<*>.pools.arcor-ip.net) at Sat Nov  <*> <*>:<*>:<*> <*>,189
+"listening on IPv4 interface eth0:<*>, <IP>#<*>",176
+[<<*>>] do_page_fault+<HEX>/<HEX>,175
+connection from <IP> () at Sun Jul <*> <*>:<*>:<*> <*>,120
+ttloop:  peer died: Invalid or incomplete multibyte or wide character,112
+[<0212ebf3>] __alloc_pages+<HEX>/<HEX>,90
+Call Trace:,88
+"httpd: page allocation failure. order:<*>, mode:<HEX>",77
+connection from <IP> () at Wed Jun <*> <*>:<*>:<*> <*>,76
+connection from <IP> () at Sun Feb <*> <*>:<*>:<*> <*>,71
+session closed for user test,69
+connection from <IP> () at Fri Jul <*> <*>:<*>:<*> <*>,68
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=pc180-<*>.nttu.edu.tw  user=root,67
+connection from <IP> () at Sat Oct  <*> <*>:<*>:<*> <*>,67
+session opened for user test by (uid=<*>),67
+connection from <IP> () at Sat Jul  <*> <*>:<*>:<*> <*>,64
+connection from <IP> () at Mon Jul <*> <*>:<*>:<*> <*>,63
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<IP>  user=nobody,63
+[<0227ecc1>] schedule+<HEX>/<HEX>,63
+ttloop:  read: Connection timed out,57
+connection from <IP> () at Sat Jun <*> <*>:<*>:<*> <*>,54
+Out of Memory: Killed process <*> (mrtg).,50
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.hebragasse.xdsl-line.inode.at,49
+[<0213f423>] put_user_size+<HEX>/<HEX>,49
+no longer listening on <IP>#<*>,48
+NET: Registered protocol family <*>,48
+connection from <IP> (host8.topspot.net) at Sun Jul <*> <*>:<*>:<*> <*>,46
+connection from <IP> (l03m-<*>-<*>-<*>-<*>.d4.club-internet.fr) at Thu Sep <*> <*>:<*>:<*> <*>,46
+connection from <IP> () at Wed Aug <*> <*>:<*>:<*> <*>,46
+connection from <IP> (<*>-<*>-<*>-<*>.dsl.in-addr.zen.co.uk) at Sun Jul <*> <*>:<*>:<*> <*>,46
+connection from <IP> (mail2.systemsevolution.com) at Wed Sep  <*> <*>:<*>:<*> <*>,46
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=ztc2-f.nas.tiscali.de  user=root,45
+[<0213d341>] read_swap_cache_async+<HEX>/<HEX>,44
+connection from <IP> () at Tue Aug  <*> <*>:<*>:<*> <*>,44
+getpeername (ftpd): Transport endpoint is not connected,43
+connection from <IP> () at Fri Feb <*> <*>:<*>:<*> <*>,42
+connection from <IP> () at Mon Sep  <*> <*>:<*>:<*> <*>,42
+restart.,42
+cupsd startup succeeded,41
+[<021364a7>] handle_mm_fault+<HEX>/<HEX>,40
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=secure.vision-xxl.com,39
+connection from <IP> () at Wed Oct <*> <*>:<*>:<*> <*>,39
+cupsd shutdown succeeded,37
+connection from <IP> () at Fri Jan <*> <*>:<*>:<*> <*>,35
+creating device node '/udev/vcs2',34
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.hinet-ip.hinet.net  user=root,34
+creating device node '/udev/vcsa2',34
+connection from <IP> () at Sat Feb <*> <*>:<*>:<*> <*>,32
+connection from <IP> (aml-sfh-3310b.adsl.wanadoo.nl) at Sun Jul <*> <*>:<*>:<*> <*>,32
+connection from <IP> () at Thu Jul  <*> <*>:<*>:<*> <*>,31
+removing device node '/udev/vcsa2',30
+[<0213647b>] handle_mm_fault+<HEX>/<HEX>,30
+[<021361c7>] do_no_page+<HEX>/<HEX>,30
+removing device node '/udev/vcs2',30
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.hinet-ip.hinet.net,26
+VM: killing process httpd,26
+connection from <IP> () at Tue Sep <*> <*>:<*>:<*> <*>,26
+Kerberos authentication failed,25
+Out of Memory: Killed process <*> (mysqld).,25
+connection from <IP> () at Fri Sep <*> <*>:<*>:<*> <*>,24
+connection from <IP> () at Wed Jan <*> <*>:<*>:<*> <*>,23
+connection from <IP> () at Sun Jun <*> <*>:<*>:<*> <*>,23
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=unknown.sagonet.net  user=root,23
+connection from <IP> (dco001.actionhosting.ca) at Sat Feb <*> <*>:<*>:<*> <*>,23
+connection from <IP> (host129.<*>.<*>.<*>.maximumasp.com) at Sat Jul  <*> <*>:<*>:<*> <*>,23
+connection from <IP> (mail.nrms.org) at Fri Feb <*> <*>:<*>:<*> <*>,23
+connection from <IP> (host-<*>.STSK.macomnet.net) at Mon Jun <*> <*>:<*>:<*> <*>,23
+connection from <IP> (<IP>.res-cmts.sm.ptd.net) at Wed Feb <*> <*>:<*>:<*> <*>,23
+connection from <IP> (mail.net-star.com.tw) at Mon Jun <*> <*>:<*>:<*> <*>,23
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=yang.dorm13.nctu.edu.tw  user=nobody,23
+[<021303bd>] do_page_cache_readahead+<HEX>/<HEX>,23
+connection from <IP> () at Thu Jul <*> <*>:<*>:<*> <*>,23
+[<0212c71b>] filemap_nopage+<HEX>/<HEX>,23
+User unknown timed out after <*> seconds at Mon Feb  <*> <*>:<*>:<*> <*>,23
+connection from <IP> () at Wed Jul  <*> <*>:<*>:<*> <*>,23
+connection from <IP> () at Tue Jul  <*> <*>:<*>:<*> <*>,23
+connection from <IP> (adsl-<*>-<*>-<*>-<*>.dsl.mtry01.pacbell.net) at Mon Jul  <*> <*>:<*>:<*> <*>,23
+[<02135e66>] do_swap_page+<HEX>/<HEX>,23
+connection from <IP> (<*>-<*>-<*>-<*>.dsl.telesp.net.br) at Thu Sep <*> <*>:<*>:<*> <*>,23
+connection from <IP> (host26-<*>.pool81112.interbusiness.it) at Thu Sep <*> <*>:<*>:<*> <*>,23
+connection from <IP> (host181-<*>.pool8255.interbusiness.it) at Tue Aug <*> <*>:<*>:<*> <*>,23
+connection from <IP> (host-<*>-<*>-<*>-<*>.apid.com) at Mon Aug <*> <*>:<*>:<*> <*>,23
+connection from <IP> (klik18.klik.bydgoszcz.pl) at Fri Aug <*> <*>:<*>:<*> <*>,23
+connection from <IP> (p508B53BA.dip.t-dialin.net) at Sun Aug  <*> <*>:<*>:<*> <*>,23
+connection from <IP> (iis.willowtec.com) at Tue Aug <*> <*>:<*>:<*> <*>,23
+connection from <IP> () at Fri Sep  <*> <*>:<*>:<*> <*>,23
+connection from <IP> (<*>.fln.virtua.com.br) at Sun Aug <*> <*>:<*>:<*> <*>,23
+connection from <IP> (static-<*>-<*>-<*>-<*>.nwrk.east.verizon.net) at Tue Sep  <*> <*>:<*>:<*> <*>,23
+connection from <IP> (pc3.digi-aube-unet.ocn.ne.jp) at Thu Sep <*> <*>:<*>:<*> <*>,23
+connection from <IP> (host190-<*>.pool8253.interbusiness.it) at Sun Aug  <*> <*>:<*>:<*> <*>,23
+connection from <IP> () at Sat Jul <*> <*>:<*>:<*> <*>,23
+connection from <IP> (p548BB4C4.dip0.t-ipconnect.de) at Fri Jan  <*> <*>:<*>:<*> <*>,23
+connection from <IP> (dsl-Chn-static-<IP>.touchtelindia.net) at Sun Jul <*> <*>:<*>:<*> <*>,23
+connection from <IP> (<*>-<*>.<*>-<*>.tampabay.res.rr.com) at Mon Jun <*> <*>:<*>:<*> <*>,23
+connection from <IP> (p54817BE0.dip.t-dialin.net) at Wed Jan <*> <*>:<*>:<*> <*>,23
+connection from <IP> (<*>-<*>-<*>-<*>.fnsce303.ipd.brasiltelecom.net.br) at Wed Jan <*> <*>:<*>:<*> <*>,23
+connection from <IP> (www.zajelgate.net) at Sun Jan  <*> <*>:<*>:<*> <*>,23
+connection from <IP> () at Tue Jul <*> <*>:<*>:<*> <*>,23
+connection from <IP> () at Fri Oct  <*> <*>:<*>:<*> <*>,23
+connection from <IP> (dslb-<*>-<*>-<*>-<*>.pools.arcor-ip.net) at Mon Nov <*> <*>:<*>:<*> <*>,23
+connection from <IP> () at Fri Nov <*> <*>:<*>:<*> <*>,23
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=ridsdale.plus.com,23
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=customer-<*>-<*>-<*>-<*>.uninet-ide.com.mx  user=fax,23
+connection from <IP> (p549A6259.dip.t-dialin.net) at Tue Nov  <*> <*>:<*>:<*> <*>,23
+connection from <IP> () at Mon Nov  <*> <*>:<*>:<*> <*>,23
+connection from <IP> () at Mon Feb  <*> <*>:<*>:<*> <*>,23
+connection from <IP> (<*>-<*>-<*>-<*>.getnet.net) at Wed Jan <*> <*>:<*>:<*> <*>,23
+connection from <IP> () at Thu Jan <*> <*>:<*>:<*> <*>,23
+connection from <IP> (<*>-<*>-<*>-<*>.getnet.net) at Thu Jan <*> <*>:<*>:<*> <*>,23
+connection from <IP> (p15025-ipadfx01yosida.nagano.ocn.ne.jp) at Mon Jan  <*> <*>:<*>:<*> <*>,23
+[<02135dee>] swapin_readahead+<HEX>/<HEX>,23
+connection from <IP> (p549A68CF.dip.t-dialin.net) at Fri Oct <*> <*>:<*>:<*> <*>,23
+connection from <IP> () at Sun Oct <*> <*>:<*>:<*> <*>,23
+connection from <IP> (dsl-Chn-static-<IP>.touchtelindia.net) at Sun Jul  <*> <*>:<*>:<*> <*>,23
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=n219076184117.netvigator.com  user=root,23
+connection from <IP> (dsl-<*>-<*>-<*>-<*>.arcor-ip.net) at Sun Jul <*> <*>:<*>:<*> <*>,23
+connection from <IP> (<IP>.sh.interxion.inode.at) at Sun Jul  <*> <*>:<*>:<*> <*>,23
+connection from <IP> () at Wed Feb <*> <*>:<*>:<*> <*>,23
+connection from <IP> (p5785FD9E.dip0.t-ipconnect.de) at Fri Oct <*> <*>:<*>:<*> <*>,23
+connection from <IP> () at Fri Jul  <*> <*>:<*>:<*> <*>,23
+connection from <IP> (ASte-Genev-Bois-<*>-<*>-<*>-<*>.w82-<*>.abo.wanadoo.fr) at Mon Nov  <*> <*>:<*>:<*> <*>,23
+connection from <IP> () at Sat Jan <*> <*>:<*>:<*> <*>,23
+connection from <IP> () at Mon Jan  <*> <*>:<*>:<*> <*>,23
+connection from <IP> (AFontenayssB-<*>-<*>-<*>-<*>.w82-<*>.abo.wanadoo.fr) at Thu Jan <*> <*>:<*>:<*> <*>,23
+connection from <IP> (host202-<*>-<*>-<*>.khi.dancom.net.pk) at Mon Feb <*> <*>:<*>:<*> <*>,22
+connection from <IP> () at Sat Aug <*> <*>:<*>:<*> <*>,22
+session closed for user root,22
+connection from <IP> () at Wed Aug  <*> <*>:<*>:<*> <*>,22
+connection from <IP> (ASte-Genev-Bois-<*>-<*>-<*>-<*>.w83-<*>.abo.wanadoo.fr) at Sun Sep  <*> <*>:<*>:<*> <*>,22
+connection from <IP> (<*>-<*>-<*>.ded.tie.cl) at Thu Jan <*> <*>:<*>:<*> <*>,22
+connection from <IP> () at Mon Oct <*> <*>:<*>:<*> <*>,22
+connection from <IP> (ip-<*>-<*>-<*>-<*>.evc.net) at Sat Aug <*> <*>:<*>:<*> <*>,21
+connection from <IP> (<*>-<*>-<*>-<*>.cust.telepacific.net) at Sat Dec  <*> <*>:<*>:<*> <*>,21
+connection from <IP> (p549E7BA5.dip.t-dialin.net) at Fri Oct <*> <*>:<*>:<*> <*>,21
+connection from <IP> (merton.whererwerunning.com) at Sat Nov <*> <*>:<*>:<*> <*>,21
+connection from <IP> (p54A0B08D.dip0.t-ipconnect.de) at Tue Sep <*> <*>:<*>:<*> <*>,21
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=jwhp5.chem.ncsu.edu  user=ftp,21
+connection from <IP> () at Tue Jan <*> <*>:<*>:<*> <*>,20
+connection from <IP> (<*>-<*>-<*>.ded.tie.cl) at Mon Jan <*> <*>:<*>:<*> <*>,20
+connection from <IP> (e182021189.adsl.alicedsl.de) at Mon Nov <*> <*>:<*>:<*> <*>,20
+creating device node '/udev/vcs4',20
+[<<*>>] recalc_task_prio+<HEX>/<HEX>,20
+connection from <IP> (ip-<*>-<*>-<*>-<*>.evc.net) at Sun Aug <*> <*>:<*>:<*> <*>,20
+gethostbyname error for ^X^X^Z^Z%8x%8x%8x%8x%8x%8x%8x%8x%8x%62716x%hn%51859x%hn\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>\<*>,20
+connection from <IP> (p54B84791.dip0.t-ipconnect.de) at Sat Feb <*> <*>:<*>:<*> <*>,19
+connection from <IP> (ark.dbstream.co.jp) at Sat Aug <*> <*>:<*>:<*> <*>,19
+[<<*>>] follow_page+<HEX>/<HEX>,19
+connection from <IP> () at Mon Feb <*> <*>:<*>:<*> <*>,19
+connection from <IP> () at Sat Aug  <*> <*>:<*>:<*> <*>,19
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.prtc.net,19
+connection from <IP> (pc1.ayaha-hs-unet.ocn.ne.jp) at Fri Nov <*> <*>:<*>:<*> <*>,19
+connection from <IP> (<*>-<*>-<*>-<*>.fnsce303.ipd.brasiltelecom.net.br) at Thu Nov <*> <*>:<*>:<*> <*>,19
+connection from <IP> (host-<*>-<*>.users.bzimage.us) at Fri Feb <*> <*>:<*>:<*> <*>,19
+creating device node '/udev/vcs3',18
+warning: can't get client address: Connection reset by peer,18
+creating device node '/udev/vcsa4',18
+connection from <IP> (mnpl-<*>-<*>.dsl.iowatelecom.net) at Thu Dec  <*> <*>:<*>:<*> <*>,18
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=c-<*>-<*>-<*>-<*>.hsd1.ca.comcast.net  user=root,18
+connection from <IP> (bdsl.<IP>.gte.net) at Fri Nov <*> <*>:<*>:<*> <*>,18
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<IP>  user=guest,18
+creating device node '/udev/vcsa3',18
+connection from <IP> () at Fri Dec  <*> <*>:<*>:<*> <*>,18
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=host123-<*>.pool8288.interbusiness.it  user=root,17
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.nexg.net  user=root,17
+[<02135e6d>] do_swap_page+<HEX>/<HEX>,17
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=pokemon1.cs.bowiestate.edu,17
+removing device node '/udev/vcsa4',17
+removing device node '/udev/vcs4',17
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=web003.knoxville.xxpansion.net  user=root,17
+ip_tables: (C) <*>-<*> Netfilter core team,17
+notify question section contains no SOA,16
+creating device node '/udev/vcs5',16
+creating device node '/udev/vcsa6',16
+succeeded,16
+connection from <IP> () at Fri Aug <*> <*>:<*>:<*> <*>,16
+connection from <IP> (NK210-<*>-<*>-<*>.adsl.static.ebtnet.net) at Tue Aug  <*> <*>:<*>:<*> <*>,16
+[<0213f1ba>] rw_vm+<HEX>/<HEX>,16
+creating device node '/udev/vcsa5',16
+connection from <IP> (p54B80A53.dip0.t-ipconnect.de) at Tue Jan <*> <*>:<*>:<*> <*>,16
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=vedgi-gw.rosprint.net,16
+3c59x: Donald Becker and others. www.scyld.com/network/vortex.html,16
+PCI: Found IRQ <*> for device <*>:<*>:0c.<*>,16
+parport0: irq <*> detected,16
+kjournald starting.  Commit interval <*> seconds,16
+EXT3-fs: mounted filesystem with ordered data mode.,16
+connection from <IP> (host217-<*>-<*>-<*>.in-addr.btopenworld.com) at Sat Nov <*> <*>:<*>:<*> <*>,16
+<*>:<*>:0c.<*>: 3Com PCI 3c905C Tornado at <HEX>. Vers LK1.<*>.<*>,16
+"parport0: PC-style at <HEX> (<HEX>) [PCSPP,TRISTATE,EPP]",16
+creating device node '/udev/vcs6',16
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=relic.centrodedatos.com,16
+creating device node '/udev/vcsa7',16
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.adsl.ttn.net  user=root,16
+creating device node '/udev/vcs7',16
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=xdsl-<*>-<*>-<*>-<*>.netcologne.de  user=test,15
+imps2: Auto-detected intellimouse PS/<*>,15
+Authentication failed from <IP> (<IP>): Software caused connection abort,15
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<IP>  user=amanda,15
+[<02119ccc>] do_exit+<HEX>/<HEX>,15
+connection from <IP> (ALyon-<*>-<*>-<*>-<*>.w86-<*>.abo.wanadoo.fr) at Wed Sep <*> <*>:<*>:<*> <*>,15
+[<0a8ddb99>] ext3_file_write+<HEX>/<HEX> [ext3],15
+session opened for user root by (uid=<*>),15
+[<<*>>] do_sync_write+<HEX>/<HEX>,15
+[<02129a95>] acct_process+<HEX>/<HEX>,15
+[<0211476a>] do_page_fault+<HEX>/<HEX>,15
+[<02129a6c>] do_acct_process+<HEX>/<HEX>,15
+connection from <IP> (lns-vlq-<*>-tou-<*>-<*>-<*>-<*>.adsl.proxad.net) at Sat Jun <*> <*>:<*>:<*> <*>,15
+[<0212d602>] generic_file_aio_write+<HEX>/<HEX>,15
+*** info [mice.c(<*>)]:,15
+[<0a8e1ba6>] ext3_reserve_inode_write+<HEX>/<HEX> [ext3],14
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=fef535e0 a2=70aa2c a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,14
+[<0a8b23ef>] journal_start+<HEX>/<HEX> [jbd],14
+[<0a8e1c17>] ext3_mark_inode_dirty+<HEX>/<HEX> [ext3],14
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=ip-<*>-<*>-<*>-<*>.ip.secureserver.net  user=root,14
+[<0214328d>] __getblk+<HEX>/<HEX>,14
+[<0212cfe2>] generic_file_aio_write_nolock+<HEX>/<HEX>,14
+[<0215456f>] inode_update_time+<HEX>/<HEX>,14
+connection from <IP> () at Thu Aug <*> <*>:<*>:<*> <*>,14
+removing device node '/udev/vcs3',14
+removing device node '/udev/vcsa3',14
+[<0a8e1c7c>] ext3_dirty_inode+<HEX>/<HEX> [ext3],14
+[<0212bd04>] find_or_create_page+<HEX>/<HEX>,14
+[<<*>>] __mark_inode_dirty+<HEX>/<HEX>,14
+[<02142ed7>] grow_dev_page+<HEX>/<HEX>,14
+[<<*>>] __getblk_slow+<HEX>/<HEX>,14
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=h64-<*>-<*>-<*>.gtconnect.net  user=root,13
+[<<*>>] dump_stack+<HEX>/<HEX>,13
+connection from <IP> () at Fri Jun <*> <*>:<*>:<*> <*>,13
+connection from <IP> () at Mon Jun <*> <*>:<*>:<*> <*>,12
+connection from <IP> (sym.gdsz.cncnet.net) at Thu Oct <*> <*>:<*>:<*> <*>,12
+connection from <IP> (p213.<*>.<*>.<*>.tisdip.tiscali.de) at Fri Oct <*> <*>:<*>:<*> <*>,12
+Out of Memory: Killed process <*> (updatedb).,12
+removing device node '/udev/vcsa5',12
+removing device node '/udev/vcsa6',12
+removing device node '/udev/vcs7',12
+removing device node '/udev/vcsa7',12
+removing device node '/udev/vcs6',12
+[<0a8e1123>] ext3_get_inode_loc+<HEX>/<HEX> [ext3],12
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<IP>  user=webmaster,12
+[<021288cf>] __print_symbol+<HEX>/<HEX>,12
+removing device node '/udev/vcs5',12
+[<021060c2>] show_trace+<HEX>/<HEX>,11
+"sendmail: page allocation failure. order:<*>, mode:<HEX>",11
+[<021189cd>] printk+<HEX>/<HEX>,11
+Out of Memory: Killed process <*> (sshd).,11
+service(sshd) ignoring max retries; <*> > <*>,11
+creating device node '/udev/vcs1',11
+creating device node '/udev/vcsa1',11
+<*> more authentication failures; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=ned.gcdtech.com  user=root,11
+[<021c8bda>] vt_console_print+<HEX>/<HEX>,11
+[<0212db65>] mempool_alloc+<HEX>/<HEX>,11
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=ned.gcdtech.com  user=root,11
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.static.jcsn.tn.charter.com,11
+[<0210737b>] do_IRQ+<HEX>/<HEX>,11
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=mail.xmjl.com  user=root,11
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=kulab-<*>-<*>.cpc.ku.ac.th  user=amanda,11
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=zummit.com,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=dialup-mum-<IP>.mtnl.net.in  user=test,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.pvoce700-nrp1.e.brasiltelecom.net.br  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=ip-<*>-<*>-<*>-<*>.ip.secureserver.net,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=massive.merukuru.org,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=adsl-dynamic-pool-xxx.fpt.vn,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=llekm-static-<IP>.vsnl.net.in,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=ponteix.ssd.sk.ca,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=www.lssu.edu  user=test,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=mail.<*>-plan.ru  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.saransk.ru,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=test.mtc.ntnu.edu.tw,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=vit94-<*>-<*>-<*>-<*>-<*>.fbx.proxad.net,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=solutions93.cobalt.com  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>.red-<*>-<*>-<*>.staticip.rima-tde.net  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=debsnet1.americannetlink.propagation.net,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=wef.hebiace.edu.cn  user=test,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.dsl.easynet.nl  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=csnsu.nsuok.edu  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=adsl-<*>-<*>-<*>-<*>.dsl.lsan03.pacbell.net  user=test,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=dsl092-<*>-<*>.phl1.dsl.speakeasy.net,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.hebragasse.xdsl-line.inode.at  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=connect.borran.com  user=adm,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=host-<IP>.addr.tdcsong.se  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=dsl-kk-<IP>.touchtelindia.net  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=julia.arkos.de  user=test,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=ip67-<*>-<*>-<*>.z201-<*>-<*>.customer.algx.net,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=pppzss.shenzhen.gd.cn  user=nobody,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=customer-reverse-entry.<IP>  user=test,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<IP>.nw.nuvox.net  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=adsl-<*>-<*>-<*>-<*>.dsl.sndg02.pacbell.net  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.ip.fastwebnet.it  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=dpc6682015008.direcpc.com  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=co-f-<*>-<*>-<*>-<*>.kgex.com.tw  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=s010600112fb9bd72.vf.shawcable.net,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=srv2.alfahost.nl,10
+ttloop:  read: Connection reset by peer,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=arx58.internetdsl.tpnet.pl,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.ebix.net.tw,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=fastfood.com.pe  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.ip.intralot.us  user=test,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>.adsl.lpoy.dnainternet.fi,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=mail.ntsec.gov.tw,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=ns.cs-net.cz,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=wcn3.tisnet.net.tw  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=host-xe04.kiosk.ws  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=www.njust.edu.cn  user=test,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=c51471f2c.cable.wanadoo.nl  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=cfp.acm.org,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=xdsl-<*>.wroclaw.dialog.net.pl  user=test,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=port0034-abx-adsl.cwjamaica.com,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=ap00.atfdc2-unet.ocn.ne.jp,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=ip67-<*>-<*>-<*>.z174-<*>-<*>.customer.algx.net,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=c-<*>-<*>-<*>-<*>.hsd1.il.comcast.net  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=ev1s-<*>-<*>-<*>-<*>.ev1servers.net,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.r-bl100.sakura.ne.jp  user=root,10
+[<0212c5b2>] page_cache_read+<HEX>/<HEX>,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=adsl-<*>-<*>-<*>-<*>.dsl.ksc2mo.swbell.net,10
+[<02115f01>] __wake_up+<HEX>/<HEX>,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=under-eepc58.kaist.ac.kr,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=under-eepc58.kaist.ac.kr  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>.ctinets.com  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=p15105218.pureserver.info  user=root,10
+Couldn't authenticate user,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>.ctinets.com,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.adsl.ttn.net  user=test,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=adsl-<*>-<*>-<*>-<*>.dsl.scrm01.pacbell.net,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>-dsl.est.estpak.ee  user=root,10
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=www.buller.hoover.fresno.k12.ca.us  user=root,10
+connection from <IP> (<*>.<*>.<*>-<*>.rev.gaoland.net) at Fri Feb <*> <*>:<*>:<*> <*>,9
+connection from <IP> () at Tue Feb  <*> <*>:<*>:<*> <*>,9
+klogd startup succeeded,9
+Starting MySQL:  succeeded,9
+bad username [],9
+sendmail startup succeeded,9
+sm-client startup succeeded,9
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=wsip-<*>-<*>-<*>-<*>.lv.lv.cox.net  user=test,9
+[<02115ed2>] __wake_up_common+<HEX>/<HEX>,9
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>-no37.tbcn.telia.com  user=root,9
+syslogd startup succeeded,9
+[<0227e913>] schedule+<HEX>/<HEX>,9
+"klogd <*>.<*>.<*>, log source = /proc/kmsg started.",9
+VFS: Mounted root (ext2 filesystem).,8
+Freeing unused kernel memory: 144k freed,8
+"ide1: BM-DMA at <HEX>-<HEX>, BIOS settings: hdc:DMA, hdd:pio",8
+"hdc: SAMSUNG CD-ROM SN-<*>, ATAPI CD/DVD-ROM drive",8
+Configuration file /etc/smartd.conf parsed.,8
+"Version <*>.<*>.<*> (APM BIOS <*>.<*>, Linux driver <*>.16ac)",8
+apmd startup succeeded,8
+Disabled Privacy Extensions on device 022db720(lo),8
+IPv6 over IPv4 tunneling driver,8
+USB Universal Host Controller Interface driver v2.<*>,8
+PCI: Found IRQ <*> for device <*>:<*>:1f.<*>,8
+BIOS-e820: 00000000000f0000 - <*> (reserved),8
+mdmpd failed,8
+automount startup succeeded,8
+ntpd <*>.<*>.<*>@<*>.<*>-r Thu Mar <*> <*>:<*>:<*> EST <*> (<*>),8
+snmpd startup succeeded,8
+ntpd startup succeeded,8
+precision = <*>.<*> usec,8
+kernel time sync status <*>,8
+NET-SNMP version <*>.<*>.<*>,8
+couldn't add command channel <IP>#<*>: not found,8
+couldn't add command channel ::<*>#<*>: not found,8
+running,8
+"rsyncd version <*>.<*>.<*> starting, listening on port <*>",8
+mdadm succeeded,8
+"synchronized to LOCAL(<*>), stratum=<*>",8
+kernel time sync disabled <*>,8
+kernel time sync enabled <*>,8
+file descriptor of service comsat has been closed,8
+select reported EBADF but no bad file descriptors were found,8
+connection from <IP> (<*>-<*>-<*>-<*>.bflony.adelphia.net) at Fri Jun <*> <*>:<*>:<*> <*>,8
+xinetd Version <*>.<*>.<*> started with libwrap loadavg options compiled in.,8
+Started working: <*> available services,8
+spamd startup succeeded,8
+creating device node '/udev/lp0',8
+privoxy startup succeeded,8
+*** info [startup.c(<*>)]:,8
+Started gpm successfully. Entered daemon mode.,8
+lp0: using parport0 (polling).,8
+ICH: chipset revision <*>,8
+ICH: not <*>%% native mode: will probe irqs later,8
+BIOS-e820: <*> - 00000000000a0000 (usable),8
+Using tsc for high-res timesource,8
+irqbalance startup succeeded,8
+"Inode-cache hash table entries: <*> (order: <*>, <*> bytes)",8
+"Dentry cache hash table entries: <*> (order: <*>, <*> bytes)",8
+Capability LSM initialized,8
+"Mount-cache hash table entries: <*> (order: <*>, <*> bytes)",8
+"listening on IPv4 interface eth0, <IP>#<*>",8
+"CPU: L1 I cache: 16K, L1 D cache: 16K",8
+rpc.statd startup succeeded,8
+Version <*>.<*>.<*> Starting,8
+Intel machine check reporting enabled on CPU#<*>.,8
+CPU: Intel Pentium III (Coppermine) stepping <*>,8
+Enabling fast FPU save and restore... done.,8
+frequency initialized <*>.<*> PPM from /var/lib/ntp/drift,8
+"configure: keyword ""authenticate"" unknown, line ignored",8
+httpd startup succeeded,8
+CPU: L2 cache: 256K,8
+"listening on IPv4 interface lo, <IP>#<*>",8
+starting BIND <*>.<*>.<*> -u named -t /var/named/chroot,8
+using <*> CPU,8
+loading configuration from '/etc/named.conf',8
+named startup succeeded,8
+ttyS1 at I/O <HEX> (irq = <*>) is a 16550A,8
+RAMDISK driver initialized: <*> RAM disks of 16384K size <*> blocksize,8
+Uniform Multi-Platform E-IDE driver Revision: <*>.00alpha2,8
+ttyS0 at I/O <HEX> (irq = <*>) is a 16550A,8
+Mounting other filesystems:  succeeded,8
+ide: Assuming 33MHz system bus speed for PIO modes; override with idebus=xx,8
+sdpd v1.<*> started,8
+ICH: IDE controller at PCI slot <*>:<*>:1f.<*>,8
+"Serial: <*>/<*> driver $Revision: <*>.<*> $ <*> ports, IRQ sharing enabled",8
+User unknown timed out after <*> seconds at Sat Aug <*> <*>:<*>:<*> <*>,8
+Squid Parent: child process <*> started,8
+Intel machine check architecture supported.,8
+xinetd startup succeeded,8
+lp0: console ready,8
+No such internal service: services/stream - DISABLING,8
+bind failed (Address already in use (errno = <*>)). service = telnet,8
+Service telnet failed to start and is deactivated.,8
+"hda: IBM-DTLA-<*>, ATA DISK drive",8
+smartd version <*>.<*> Copyright (C) <*>-<*> Bruce Allen,8
+Using cfq io scheduler,8
+Home page is http://smartmontools.sourceforge.net/,8
+"ide0 at <HEX>-<HEX>,<HEX> on irq <*>",8
+Opened configuration file /etc/smartd.conf,8
+"serio: i8042 AUX port at <HEX>,<HEX> irq <*>",8
+input: ImPS/<*> Logitech Wheel Mouse on isa0060/serio1,8
+"serio: i8042 KBD port at <HEX>,<HEX> irq <*>",8
+input: AT Translated Set <*> keyboard on isa0060/serio0,8
+"md: md driver <*>.<*>.<*> MAX_MD_DEVS=<*>, MD_SB_DISKS=<*>",8
+"IP: routing cache hash table of <*> buckets, 4Kbytes",8
+checking if image is initramfs...it isn't (no cpio magic); looks like an initrd,8
+Freeing initrd memory: 186k freed,8
+md: Autodetecting RAID arrays.,8
+md: autorun ...,8
+md: ... autorun DONE.,8
+RAMDISK: Compressed image found at block <*>,8
+drivers/usb/input/hid-core.c: v2.<*>:USB HID core driver,8
+mice: PS/<*> mouse device common for all mice,8
+"ide1 at <HEX>-<HEX>,<HEX> on irq <*>",8
+Charge: * * * (-<*>% unknown),8
+Enabling unmasked SIMD FPU exception support... done.,8
+Checking 'hlt' instruction... OK.,8
+"ide0: BM-DMA at <HEX>-<HEX>, BIOS settings: hda:DMA, hdb:pio",8
+BIOS-provided physical RAM map:,8
+Starting hpoj:  succeeded,8
+TCP: Hash tables configured (established <*> bind <*>),8
+"hda: <*> sectors (<*> MB) w/1916KiB Cache, CHS=<*>/<*>/<*>, UDMA(<*>)",8
+"Device: /dev/hda, is SMART capable. Adding to ""monitor"" list.",8
+hda: max request size: 128KiB,8
+"Device: /dev/hda, found in smartd database.",8
+crond startup succeeded,8
+Initializing IPsec netlink socket,8
+session closed for user htt,8
+Starting background readahead:,8
+Starting readahead:  succeeded,8
+messagebus startup succeeded,8
+gpm startup succeeded,8
+session opened for user htt by (uid=<*>),8
+xfs startup succeeded,8
+htt startup succeeded,8
+started.,8
+Linux agpgart interface v0.<*> (c) Dave Jones,8
+apm: BIOS version <*>.<*> Flags <HEX> (Driver version <*>.16ac),8
+audit(<*>.<*>:<*>): initialized,8
+"Total HugeTLB memory allocated, <*>",8
+HCI daemon ver <*>.<*> started,8
+sdpd startup succeeded,8
+agpgart: AGP aperture is 64M @ <HEX>,8
+"Dquot-cache hash table entries: <*> (order <*>, <*> bytes)",8
+SELinux:  Registering netfilter hooks,8
+Initializing Cryptographic API,8
+pci_hotplug: PCI Hot Plug PCI Core version: <*>.<*>,8
+agpgart: Detected an Intel i810 E Chipset.,8
+agpgart: Maximum main memory to use for agp memory: 93M,8
+isapnp: Scanning for PnP cards...,8
+anacron startup succeeded,8
+atd startup succeeded,8
+smartd has fork()ed into background mode. New PID=<*>.,8
+agpgart: detected 4MB dedicated video ram.,8
+smartd startup succeeded,8
+"hdc: ATAPI 24X CD-ROM drive, 128kB Cache",8
+usbcore: registered new driver hiddev,8
+hdc: Disabling (U)DMA for SAMSUNG CD-ROM SN-<*> (blacklisted),8
+Uniform CD-ROM driver Revision: <*>.<*>,8
+ide-floppy driver <*>.<*>.newide,8
+usbcore: registered new driver hid,8
+"Device: /dev/hda, opened",8
+hda: hda1 hda2 hda3,8
+Monitoring <*> ATA and <*> SCSI devices,8
+FDC <*> is a National Semiconductor PC87306,8
+process `syslogd' is using obsolete setsockopt SO_BSDCOMPAT,8
+Bluetooth: Core ver <*>.<*>,8
+Bluetooth: HCI device and connection manager initialized,8
+Bluetooth: HCI socket layer initialized,8
+Bluetooth: L2CAP ver <*>.<*>,8
+Bluetooth: L2CAP socket layer initialized,8
+Bluetooth: RFCOMM ver <*>.<*>,8
+Bluetooth: RFCOMM socket layer initialized,8
+Bluetooth: RFCOMM TTY layer initialized,8
+SCSI subsystem initialized,8
+inserting floppy driver for <*>.<*>.<*>-<*>.<*>,8
+Floppy drive(s): fd0 is <*>.44M,8
+"uhci_hcd <*>:<*>:1f.<*>: new USB bus registered, assigned bus number <*>",8
+hub <*>-<*>:<*>.<*>: USB hub found,8
+hub <*>-<*>:<*>.<*>: <*> ports detected,8
+"EXT3 FS on hda1, internal journal",8
+hcid startup succeeded,8
+isapnp: No Plug & Play device found,8
+Real Time Clock Driver v1.<*>,8
+microcode: No suitable data for cpu <*>,8
+microcode: CPU0 already at revision <HEX> (current=<HEX>),8
+IA-<*> Microcode Update Driver: v1.<*> <tigran@veritas.com>,8
+Starting pcmcia:  succeeded,8
+VFS: Disk quotas dquot_6.<*>.<*>,8
+"EXT3 FS on hda2, internal journal",8
+device-mapper: <*>.<*>.<*>-ioctl (<*>-<*>-<*>) initialised: dm@uk.sistina.com,8
+uhci_hcd <*>:<*>:1f.<*>: UHCI Host Controller,8
+cdrom: open failed.,8
+Adding 262072k swap on /dev/hda3.  Priority:-<*> extents:<*>,8
+Initializing CPU#<*>,8
+mapped 4G/4G trampoline to ffff3000.,8
+portmap startup succeeded,8
+"CPU <*> irqstacks, hard=<*> soft=<*>",8
+PID hash table entries: <*> (order <*>: <*> bytes),8
+"uhci_hcd <*>:<*>:1f.<*>: irq <*>, io base 0000ff80",8
+Detected <*>.<*> MHz processor.,8
+Console: colour VGA+ 8<HEX>,8
+Calibrating delay loop... <*>.<*> BogoMIPS,8
+"Memory: 125312k/129720k available (1540k kernel code, 3860k reserved, 599k data, 144k init, 0k highmem)",8
+SELinux:  Initializing.,8
+SELinux:  Starting in permissive mode,8
+"There is already a security framework initialized, register_security failed.",8
+Security Scaffold v1.<*>.<*> initialized,8
+Failure registering capabilities with the kernel,8
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=biblioteka.wsi.edu.pl,8
+selinux_register_security:  Registering secondary module capability,8
+Authentication failed from <IP> (<IP>): Permission denied in replay cache code,8
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=adsl-<*>-<*>-<*>-<*>.dsl.sntc01.sbcglobal.net  user=test,8
+Linux version <*>.<*>.<*>-<*>.<*> (bhcompile@bugs.build.redhat.com) (gcc version <*>.<*>.<*> <*> (Red Hat Linux <*>.<*>.<*>-<*>)) #<*> Sat May <*> <*>:<*>:<*> EDT <*>,8
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=alf-<IP>.zonepro-serveurs.net,8
+connection from <IP> (<*>-<*>.<*>.<*>.adsl.skynet.be) at Wed Feb  <*> <*>:<*>:<*> <*>,8
+"ANONYMOUS FTP LOGIN FROM <IP>, <*>-<*>.<*>.<*>.adsl.skynet.be (Sgpuser@home.com)",8
+POSIX conformance testing by UNIFIX,8
+"PCI: PCI BIOS revision <*>.<*> entry at <HEX>, last bus=<*>",8
+PCI: Using configuration type <*>,8
+mtrr: v2.<*> (<*>),8
+ACPI: Subsystem revision <*>,8
+ACPI: Interpreter disabled.,8
+Linux Plug and Play Support v0.<*> (c) Adam Belay,8
+usbcore: registered new driver usbfs,8
+usbcore: registered new driver hub,8
+rpc.idmapd startup succeeded,8
+ACPI: ACPI tables contain no PCI IRQ routing entries,8
+PCI: Invalid ACPI-PCI IRQ routing table,8
+Initializing random number generator:  succeeded,8
+PCI: Probing PCI hardware,8
+PCI: Probing PCI hardware (bus <*>),8
+Transparent bridge - <*>:<*>:1e.<*>,8
+"Normal zone: <*> pages, LIFO batch:<*>",8
+"HighMem zone: <*> pages, LIFO batch:<*>",8
+DMI <*>.<*> present.,8
+ACPI disabled because your bios is from <*> and too old,8
+You can enable it with acpi=force,8
+Built <*> zonelists,8
+PCI: Using IRQ router PIIX/ICH [<*>/<*>] at <*>:<*>:1f.<*>,8
+BIOS-e820: <*> - 0000000007eae000 (usable),8
+BIOS-e820: 0000000007eae000 - <*> (reserved),8
+BIOS-e820: 00000000ffb00000 - <*> (reserved),8
+0MB HIGHMEM available.,8
+126MB LOWMEM available.,8
+zapping low mappings.,8
+On node <*> totalpages: <*>,8
+"DMA zone: <*> pages, LIFO batch:<*>",8
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=mail.fullerproperties.com  user=root,7
+[<<*>>] call_console_drivers+<HEX>/<HEX>,7
+[<0212c784>] filemap_nopage+<HEX>/<HEX>,7
+Kernel command line: ro root=LABEL=/ rhgb quiet,7
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.webtal.com.br,7
+connection from <IP> (ALyon-<*>-<*>-<*>-<*>.w86-<*>.abo.wanadoo.fr) at Mon Sep <*> <*>:<*>:<*> <*>,7
+audit: initializing netlink socket (disabled),7
+Setting network parameters:  succeeded,7
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=server3.sugolan.hu,7
+Bringing up loopback interface:  succeeded,7
+connection from <IP> (lns-vlq-<*>-tou-<*>-<*>-<*>-<*>.adsl.proxad.net) at Fri Jun <*> <*>:<*>:<*> <*>,7
+Out of Memory: Killed process <*> (ld-linux.so.<*>).,7
+SELinux:  Unregistering netfilter hooks,7
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.static.exatt.net  user=root,7
+SELinux:  Disabled at runtime.,7
+session opened for user root by LOGIN(uid=<*>),7
+connection from <IP> () at Sat Nov <*> <*>:<*>:<*> <*>,6
+[<0213f3d3>] get_user_size+<HEX>/<HEX>,6
+connection from <IP> () at Wed Dec  <*> <*>:<*>:<*> <*>,6
+audit(<*>.<*>:<*>): item=<*> inode=<*> dev=<*>:<*>,6
+removing device node '/udev/vcs1',6
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=i222-<*>-<*>-<*>.s02.a012.ap.plala.or.jp  user=root,6
+removing device node '/udev/vcsa1',6
+ROOT LOGIN ON tty2,6
+connection from <IP> (p54B83776.dip0.t-ipconnect.de) at Sun Nov <*> <*>:<*>:<*> <*>,6
+.,6
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=ridsdale.plus.com  user=root,6
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=mailman.ywso.com  user=test,6
+connection from <IP> (ulm9-d9bdb268.pool.mediaWays.net) at Mon Oct  <*> <*>:<*>:<*> <*>,6
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.dsl.teksavvy.com  user=test,6
+setsockopt (IP_TOS): Operation not supported,6
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=c-<*>-<*>-<*>-<*>.hsd1.nj.comcast.net,6
+[<0211fc74>] sys_rt_sigprocmask+<HEX>/<HEX>,5
+[<02152b72>] d_instantiate+<HEX>/<HEX>,5
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=coldea.teleson.ro  user=guest,5
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=troi.bluesky-technologies.com  user=root,5
+[<<*>>] __call_console_drivers+<HEX>/<HEX>,5
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.dimenoc.com  user=root,5
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>.red-<*>-<*>-<*>.staticip.rima-tde.net  user=fax,5
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<IP>  user=postfix,5
+[<0215242b>] dput+<HEX>/<HEX>,5
+removing device node '/udev/vcsa8',5
+removing device node '/udev/vcs8',5
+[<021529bb>] d_alloc+<HEX>/<HEX>,5
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=bozesan.teleson.ro  user=test,5
+audit(<*>.<*>:<*>): item=<*> name=/dev/pts/<*> inode=<*> dev=<*>:<*>,5
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=d211-<*>-<*>-<*>.rev.krline.net,5
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=stat.<*>-<*>-<*>-<*>.atlanet.it,5
+open(/dev/pts/<*>): No such file or directory,5
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=fparas.securepathways.com,5
+klogd shutdown succeeded,5
+sendmail shutdown failed,5
+Kernel log daemon terminating.,5
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=dms.geos.ntnu.edu.tw,5
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=user-12ldoks.cable.mindspring.com,5
+[<021208bf>] sys_rt_sigaction+<HEX>/<HEX>,5
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=mail.23rhodes.net,5
+[<021359c3>] do_wp_page+<HEX>/<HEX>,5
+[<021c8b76>] vt_console_print+<HEX>/<HEX>,5
+Kernel logging (proc) stopped.,5
+Exiting,4
+crond shutdown succeeded,4
+xinetd shutdown succeeded,4
+apmd shutdown succeeded,4
+snmpd shutdown succeeded,4
+[<0211c01d>] do_proc_dointvec_conv+<HEX>/<HEX>,4
+[<0211c38d>] proc_dointvec+<HEX>/<HEX>,4
+[<021295e4>] check_free_space+<HEX>/<HEX>,4
+password changed for test,4
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=h9-<*>-<*>-<*>.seed.net.tw,4
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=h8441253073.dsl.speedlinq.nl  user=root,4
+Exiting...,4
+spamd shutdown succeeded,4
+sshd -TERM succeeded,4
+ntpd exiting on signal <*>,4
+Saving random seed:  succeeded,4
+ntpd shutdown succeeded,4
+smartd is exiting (exit status <*>),4
+smartd shutdown succeeded,4
+smartd received signal <*>: Terminated,4
+Stopping squid:,4
+httpd shutdown succeeded,4
+Squid Parent: child process <*> exited with status <*>,4
+Stopping squid:  succeeded,4
+Switching to runlevel: <*>,4
+shutting down for system reboot,4
+privoxy shutdown succeeded,4
+atd shutdown succeeded,4
+Received TERM or STOP signal...  shutting down...,4
+<*>+<*> records in,4
+<*>+<*> records out,4
+irw_killserver:cannaserver end,4
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=c-<*>-<*>-<*>-<*>.hsd1.il.comcast.net  user=test,4
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=adsl-<*>-<*>-<*>-<*>.nh.sparqnet.net,4
+Stopping Canna server: succeeded,4
+gpm shutdown succeeded,4
+Received SNMP packet(s) from <IP>,4
+kernel.core_uses_pid = <*>,4
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=c9063558.virtua.com.br,4
+EXT3-fs: INFO: recovery required on readonly filesystem.,4
+EXT3-fs: write access will be enabled during recovery.,4
+EXT3-fs: recovery complete.,4
+connection from <IP> (mx.dyn.com.ar) at Sat Feb <*> <*>:<*>:<*> <*>,4
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=host81-<*>-<*>-<*>.in-addr.btopenworld.com,4
+jserver shutdown succeeded,3
+<*> more authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<IP>  user=test,3
+portmap shutdown succeeded,3
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=host112118.metrored.net.mx  user=test,3
+audit(<*>.<*>:<*>): item=<*> name=/proc/sys/kernel/modprobe inode=<*> dev=<*>:<*>,3
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=server.novacero.com  user=test,3
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=pcp0012132427pcs.benslm01.pa.comcast.net  user=webmaster,3
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=ftc.fullerproperties.com  user=root,3
+sendmail shutdown succeeded,3
+audit(<*>.<*>:<*>): item=<*> name=/var/gdm/.gdmfifo inode=<*> dev=<*>:<*>,3
+sm-client shutdown failed,3
+Stopping MySQL:  succeeded,3
+[<0211bdc5>] do_rw_proc+<HEX>/<HEX>,3
+[<02142d47>] invalidate_inode_buffers+<HEX>/<HEX>,3
+*** info [client.c(<*>)]:,3
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=<*> a2=<*> a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,3
+connection from <IP> (P6c2c.p.pppool.de) at Fri Feb <*> <*>:<*>:<*> <*>,3
+[<021287f4>] __print_symbol+<HEX>/<HEX>,3
+connection from <IP> (mx.dyn.com.ar) at Fri Feb <*> <*>:<*>:<*> <*>,3
+[<021359f7>] do_wp_page+<HEX>/<HEX>,3
+[<021364c6>] handle_mm_fault+<HEX>/<HEX>,3
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=mail.varpalota.hu  user=root,3
+audit(<*>.<*>:<*>): item=<*> name=/dev/log inode=<*> dev=<*>:<*>,3
+sm-client shutdown succeeded,3
+messagebus -TERM succeeded,3
+terminating,3
+"Caught signal <*>, un-registering and exiting.",3
+rpc.statd shutdown succeeded,3
+xfs shutdown succeeded,3
+"SELinux: initialized (dev , type tmpfs), uses transition SIDs",2
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=adsl-<*>-<*>-<*>-<*>.dsl.pltn13.pacbell.net  user=root,2
+named shutdown failed,2
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=alternativadigital.inext.net.mx  user=test,2
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=wsip-<*>-<*>-<*>-<*>.lv.lv.cox.net,2
+Stopping MySQL:  failed,2
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=ast198.internetdsl.tpnet.pl  user=root,2
+audit(<*>.<*>:<*>): item=<*> name=/initrd/rhgb-socket inode=<*> dev=<*>:<*>,2
+connection from <IP> (P6c65.p.pppool.de) at Thu Feb <*> <*>:<*>:<*> <*>,2
+Sep <*> <*>:<*>:<*> Privoxy(-<*>) Info: loading configuration file '/etc/privoxy/config':,2
+[<02135b2f>] do_wp_page+<HEX>/<HEX>,2
+connection from <IP> (P6c65.p.pppool.de) at Fri Feb <*> <*>:<*>:<*> <*>,2
+connection from <IP> (P56f9.p.pppool.de) at Fri Feb <*> <*>:<*>:<*> <*>,2
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=ip64-<*>-<*>-<*>.z48-<*>-<*>.customer.algx.net,2
+connection from <IP> (bby35.neoplus.adsl.tpnet.pl) at Sun Feb <*> <*>:<*>:<*> <*>,2
+shutting down,2
+exiting,2
+named shutdown succeeded,2
+Authentication failed from <IP> (<*>-<*>-<*>-<*>-cable.canals.ro): Software caused connection abort,2
+Connection from <IP> on illegal port,2
+audit(<*>.<*>:<*>): item=<*> name=/initrd/XFree86.<*>.log inode=<*> dev=<*>:<*>,2
+Out of Memory: Killed process <*> (named).,2
+audit(<*>.<*>:<*>): item=<*> name=/sys//devices/pci0000:<*>/<*>:<*>:1f.<*>/usb1/bNumConfigurations inode=<*> dev=<*>:<*>,2
+net.ipv4.conf.default.rp_filter = <*>,2
+kernel.sysrq = <*>,2
+connection from <IP> (cpe-<*>-<*>-<*>-<*>.houston.res.rr.com) at Tue Sep <*> <*>:<*>:<*> <*>,2
+connection from <IP> (ARennes-<*>-<*>-<*>-<*>.w81-<*>.abo.wanadoo.fr) at Fri Dec  <*> <*>:<*>:<*> <*>,2
+session opened for user test by root(uid=<*>),2
+"FAILED LOGIN <*> FROM (null) FOR root, Authentication failure",2
+VM: killing process sendmail,2
+authentication failure; logname=test uid=<*> euid=<*> tty= ruser= rhost=  user=test,2
+[<0214201b>] __fput+<HEX>/<HEX>,2
+[<<*>>] do_IRQ+<HEX>/<HEX>,2
+audit(<*>.<*>:<*>): item=<*> name=/udev/device-mapper inode=<*> dev=0a:3f,2
+audit(<*>.<*>:<*>): item=<*> name=/dev/mapper/control inode=<*> dev=0a:3f,2
+audit(<*>.<*>:<*>): item=<*> name=/dev/pts inode=<*> dev=<*>:<*>,2
+[<0a8e11ed>] ext3_get_inode_loc+<HEX>/<HEX> [ext3],2
+audit(<*>.<*>:<*>): item=<*> name=/proc/sys/kernel/hotplug inode=<*> dev=<*>:<*>,2
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=fef3cbb0 a2=aea13c a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,2
+connection from <IP> () at Thu Sep <*> <*>:<*>:<*> <*>,2
+audit(<*>.<*>:<*>): item=<*> name=/bin/bash inode=<*> dev=<*>:<*>,2
+audit(<*>.<*>:<*>): item=<*> name=/dev/mapper/control inode=<*> dev=<*>:<*>,2
+[<02221a76>] input_unregister_device+<HEX>/<HEX>,2
+User unknown timed out after <*> seconds at Thu Sep <*> <*>:<*>:<*> <*>,2
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=www.shatura.com,2
+Jun <*> <*>:<*>:<*> Privoxy(-<*>) Info: loading configuration file '/etc/privoxy/config':,2
+<*> more authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=bozesan.teleson.ro  user=test,2
+"FAILED LOGIN <*> FROM (null) FOR , Authentication failure",2
+connection from <IP> (alpu2nts.alpura.com) at Sun Feb <*> <*>:<*>:<*> <*>,2
+"ANONYMOUS FTP LOGIN FROM <IP>,  (anonymous)",2
+audit(<*>.<*>:<*>): item=<*> name=/initrd inode=<*> dev=<*>:<*>,2
+connection from <IP> (ip-<*>-<*>.evhr.net) at Tue Sep  <*> <*>:<*>:<*> <*>,2
+spurious 8259A interrupt: IRQ7.,1
+Out of Memory: Killed process <*> (xfs).,1
+Out of Memory: Killed process <*> (jserver).,1
+Out of Memory: Killed process <*> (crond).,1
+Out of Memory: Killed process <*> (htt_server).,1
+[<0212d1de>] generic_file_aio_write_nolock+<HEX>/<HEX>,1
+[<021284a0>] module_text_address+<HEX>/<HEX>,1
+Out of Memory: Killed process <*> (prelink).,1
+Out of Memory: Killed process <*> (portmap).,1
+Out of Memory: Killed process <*> (rpmq).,1
+Out of Memory: Killed process <*> (sort).,1
+Out of Memory: Killed process <*> (dbus-daemon-<*>).,1
+printk: <*> messages suppressed.,1
+[<02134aa0>] clear_page_tables+<HEX>/<HEX>,1
+[<02137b89>] free_pgtables+<HEX>/<HEX>,1
+[<02137ca8>] unmap_region+<HEX>/<HEX>,1
+[<02137c1f>] unmap_vma_list+<HEX>/<HEX>,1
+[<0212144c>] sys_setuid+<HEX>/<HEX>,1
+Out of Memory: Killed process <*> (diskcheck).,1
+Master rebooting...,1
+messagebus shutdown failed,1
+xfs shutdown failed,1
+jserver shutdown failed,1
+connection from <IP> (<*>-<*>-<*>-<*>-cable.canals.ro) at Sat Oct <*> <*>:<*>:<*> <*>,1
+Client hung up - probable port-scan,1
+rsync: connection unexpectedly closed (<*> bytes read so far),1
+rsync error: error in rsync protocol data stream (code <*>) at io.c(<*>),1
+Connection from <*>-<*>-<*>-<*>-cable.canals.ro (<IP>),1
+connect from <*>-<*>-<*>-<*>-cable.canals.ro,1
+connection from <IP> (<*>-<*>-<*>-<*>-cable.canals.ro) at Sun Oct <*> <*>:<*>:<*> <*>,1
+[smux_accept] accepted fd <*> from <IP>:<*>,1
+Unable to get command line from client!,1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>-cable.canals.ro  user=root,1
+<*> more authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>-cable.canals.ro  user=root,1
+^[[60G[  ^[[<*>;32m,1
+Oct <*> <*>:<*>:<*> Privoxy(-<*>) Info: loading configuration file '/etc/privoxy/config':,1
+hda: dma_timer_expiry: dma status == <HEX>,1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=maior.teleson.ro  user=info,1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=maior.teleson.ro  user=webmaster,1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=www.etsin.upm.es  user=root,1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=squid.netcomputers.ro  user=test,1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=iorganet3.teleson.ro,1
+wall: user test broadcasted <*> lines (<*> chars),1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>-cable.canals.ro  user=test,1
+connection from <IP> (user-10cm1iq.cable.mindspring.com) at Wed Oct <*> <*>:<*>:<*> <*>,1
+^[[60G[  ^[[<*>;32mOK,1
+rpc.statd shutdown failed,1
+portmap shutdown failed,1
+Dec <*> <*>:<*>:<*> Privoxy(-<*>) Info: loading configuration file '/etc/privoxy/config':,1
+ROOT LOGIN ON tty3,1
+bad username [\],1
+syslogd shutdown succeeded,1
+Bringing up interface eth0:  succeeded,1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=nous.soft.net  user=root,1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=donau064.server4you.de  user=root,1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=mail.apcosoft.net  user=root,1
+Kernel command line: ro root=LABEL=/ rhgb quiet audit=<*>,1
+audit: enabled (after initialization),1
+audit: initializing netlink socket (enabled),1
+"security:  <*> users, <*> roles, <*> types, <*> bools",1
+"security:  <*> classes, <*> rules",1
+SELinux:  Completing initialization.,1
+SELinux:  Setting up existing superblocks.,1
+"SELinux: initialized (dev , type selinuxfs), uses genfs_contexts",1
+"SELinux: initialized (dev hda2, type ext3), uses xattr",1
+"SELinux: initialized (dev ram0, type ext2), uses xattr",1
+"SELinux: initialized (dev , type mqueue), not configured for labeling",1
+"SELinux: initialized (dev , type hugetlbfs), not configured for labeling",1
+"SELinux: initialized (dev , type devpts), uses transition SIDs",1
+"SELinux: initialized (dev , type eventpollfs), uses genfs_contexts",1
+"SELinux: initialized (dev , type pipefs), uses task SIDs",1
+"SELinux: initialized (dev , type futexfs), uses genfs_contexts",1
+"SELinux: initialized (dev , type sockfs), uses task SIDs",1
+"SELinux: initialized (dev , type proc), uses genfs_contexts",1
+"SELinux: initialized (dev , type bdev), uses genfs_contexts",1
+"SELinux: initialized (dev , type rootfs), uses genfs_contexts",1
+"SELinux: initialized (dev , type sysfs), uses genfs_contexts",1
+audit(<*>.<*>:<*>): avc:  denied  { getattr } for  pid=<*> exe=/sbin/init path=/dev/initctl dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=fifo_file,1
+audit(<*>.<*>:<*>): avc:  denied  { read write } for  pid=<*> exe=/sbin/init name=initctl dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=fifo_file,1
+audit(<*>.<*>:<*>): avc:  denied  { syslog_console } for  pid=<*> exe=/bin/dmesg scontext=system_u:system_r:kernel_t tcontext=system_u:system_r:kernel_t tclass=system,1
+"SELinux: initialized (dev , type ramfs), uses genfs_contexts",1
+audit(<*>.<*>:<*>): avc:  denied  { setattr } for  pid=<*> exe=/usr/bin/rhgb name=/ dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ramfs_t tclass=dir,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=805ccbd a1=1c0 a2=9a397c8 a3=1c0 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { search } for  pid=<*> exe=/sbin/ifconfig name=net dev= ino=-<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysctl_net_t tclass=dir,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=8051f0f a1=<*> a2=80545a0 a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/proc/sys/net/econet,1
+audit(<*>.<*>:<*>): avc:  denied  { search } for  pid=<*> exe=/usr/bin/rhgb dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ramfs_t tclass=dir,1
+audit(<*>.<*>:<*>): avc:  denied  { write } for  pid=<*> exe=/usr/bin/rhgb dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ramfs_t tclass=dir,1
+audit(<*>.<*>:<*>): avc:  denied  { add_name } for  pid=<*> exe=/usr/bin/rhgb name=rhgb-socket scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ramfs_t tclass=dir,1
+audit(<*>.<*>:<*>): avc:  denied  { create } for  pid=<*> exe=/usr/bin/rhgb name=rhgb-socket scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ramfs_t tclass=sock_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=feee2dd0 a2=<*> a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { setattr } for  pid=<*> exe=/usr/bin/rhgb name=rhgb-socket dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ramfs_t tclass=sock_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=805cd2b a1=1c0 a2=<*> a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { create } for  pid=<*> exe=/usr/X11R6/bin/Xorg name=XFree86.<*>.log scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ramfs_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=8fea430 a1=<*> a2=1b6 a3=1b6 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/X11R6/bin/Xorg scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:xserver_port_t tclass=tcp_socket,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=fee65200 a2=<*> a3=fee65260 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { write } for  pid=<*> exe=/usr/X11R6/bin/Xorg path=/initrd/XFree86.<*>.log dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ramfs_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=81f6f20 a2=b a3=b items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { write } for  pid=<*> exe=/usr/X11R6/bin/Xorg name=<*>.<*> dev= ino=-<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:proc_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=fee652b0 a1=<*> a2=<*> a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/proc/bus/pci/<*>/<*>.<*> inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { execute } for  pid=<*> path=/dev/mem dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=chr_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=f0000 a1=<*> a2=<*> a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { search } for  pid=<*> exe=/usr/lib/vte/gnome-pty-helper dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:devpts_t tclass=dir,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=682cc3 a1=<*> a2=<*> a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/dev/ptmx inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { getattr } for  pid=<*> exe=/usr/lib/vte/gnome-pty-helper path=/dev/pts/<*> dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:devpts_t tclass=chr_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=fef6c158 a1=fef6c0ac a2=68cffc a3=fef6c09f items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { read write } for  pid=<*> exe=/usr/lib/vte/gnome-pty-helper name=<*> dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:devpts_t tclass=chr_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=fef6d1cc a1=<*> a2=<*> a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { ioctl } for  pid=<*> exe=/usr/lib/vte/gnome-pty-helper path=/dev/pts/<*> dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:devpts_t tclass=chr_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=<*> a2=fef6d168 a3=fef6d168 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { setattr } for  pid=<*> exe=/usr/lib/vte/gnome-pty-helper name=<*> dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:devpts_t tclass=chr_file,1
+audit(<*>.<*>:<*>): avc:  denied  { write } for  pid=<*> exe=/usr/bin/rhgb-client name=rhgb-socket dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ramfs_t tclass=sock_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=feea18b0 a2=68cffc a3=9bc9858 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { write } for  pid=<*> exe=/sbin/sysctl name=ip_forward dev= ino=-<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysctl_net_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=<*> a2=1b6 a3=1b6 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/proc/sys/net/ipv4/ip_forward inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { getattr } for  pid=<*> exe=/sbin/sysctl path=/proc/sys/net/ipv4/ip_forward dev= ino=-<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysctl_net_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=fef0c808 a2=68cffc a3=87171c0 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+"SELinux: initialized (dev , type usbdevfs), uses genfs_contexts",1
+"SELinux: initialized (dev , type usbfs), uses genfs_contexts",1
+audit(<*>.<*>:<*>): avc:  denied  { getattr } for  pid=<*> exe=/bin/bash path=/sys/devices/pci0000:<*>/<*>:<*>:1f.<*>/usb1/bNumConfigurations dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysfs_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=80d028c a1=fefff650 a2=68cffc a3=80d028c items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { read } for  pid=<*> exe=/bin/cat name=bNumConfigurations dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysfs_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=fef6de9a a1=<*> a2=<*> a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { mounton } for  pid=<*> exe=/bin/mount path=/proc/bus/usb dev= ino=-<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:proc_t tclass=dir,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=87a8a18 a1=87a8a28 a2=87a8a40 a3=c0ed0000 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/proc/bus/usb inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { getattr } for  pid=<*> exe=/usr/bin/readlink path=/sys dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysfs_t tclass=dir,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=87ee038 a1=fef69978 a2=68cffc a3=87ee038 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/sys inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { read } for  pid=<*> exe=/bin/grep name=devices dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:usbdevfs_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=fef14e91 a1=<*> a2=<*> a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/proc/bus/usb/devices inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { getattr } for  pid=<*> exe=/bin/grep path=/proc/bus/usb/devices dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:usbdevfs_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=805a2e4 a2=68cffc a3=88237c8 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { create } for  pid=<*> exe=/sbin/minilogd name=log scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=sock_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=fef4d420 a2=fef4d440 a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { getattr } for  pid=<*> exe=/sbin/minilogd path=/dev/log dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=sock_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=80490b4 a1=fef4d22c a2=68cffc a3=fef4d22c items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { write } for  pid=<*> exe=/sbin/initlog name=log dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=sock_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=feee0794 a2=68cffc a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { unlink } for  pid=<*> exe=/bin/rm name=control dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=chr_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=fefb8ea0 a1=<*> a2=fef31670 a3=fefb8ea0 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { read } for  pid=<*> exe=/sbin/udev name=device-mapper dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysfs_t tclass=dir,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=9d3274a a1=<*> a2=<*> a3=9d325a0 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/sys/class/misc/device-mapper inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { create } for  pid=<*> exe=/sbin/nash name=control scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=chr_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=804fffa a1=<*> a2=a3f a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { check_context } for  pid=<*> exe=/sbin/restorecon scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:security_t tclass=security,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=95a8180 a2=1c a3=95a9188 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { setattr } for  pid=<*> exe=/sbin/udev name=device-mapper dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=chr_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=fef96e54 a1=<*> a2=<*> a3=a3f items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=net2.program.com.tw,1
+audit(<*>.<*>:<*>): avc:  denied  { relabelfrom } for  pid=<*> exe=/sbin/restorecon name=control dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=chr_file,1
+audit(<*>.<*>:<*>): avc:  denied  { relabelto } for  pid=<*> exe=/sbin/restorecon name=control dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:lvm_control_t tclass=chr_file,1
+audit(<*>.<*>:<*>): avc:  denied  { relabelto } for  pid=<*> exe=/sbin/restorecon name=device-mapper dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:device_t tclass=chr_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=fefbbebe a1=dd6c6b a2=<*> a3=1b items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=fef38e8e a1=dd6c6b a2=95aff00 a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=data.nhwsh.tp.edu.tw  user=root,1
+audit(<*>.<*>:<*>): avc:  denied  { getattr } for  pid=<*> exe=/bin/bash path=/dev/mapper/control dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:lvm_control_t tclass=chr_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=80cfbcc a1=fefff8d0 a2=68cffc a3=80cfbcc items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { getattr } for  pid=<*> exe=/sbin/lvm.static path=/dev/pts dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:devpts_t tclass=dir,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=82e3fa0 a1=fefab170 a2=<*> a3=fefab170 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=host227.infiniconsys.com  user=root,1
+audit(<*>.<*>:<*>): avc:  denied  { read } for  pid=<*> exe=/sbin/lvm.static dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:devpts_t tclass=dir,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=82e3fa0 a1=<*> a2=<*> a3=82e3fa0 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { relabelfrom } for  pid=<*> exe=/sbin/restorecon name=mtab dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=file,1
+audit(<*>.<*>:<*>): avc:  denied  { relabelto } for  pid=<*> exe=/sbin/restorecon name=mtab dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:etc_runtime_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=feff3e98 a1=dd6c6b a2=a03fe28 a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/etc/mtab inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { relabelto } for  pid=<*> exe=/sbin/restorecon name=ld.so.cache dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ld_so_cache_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=fef5fe91 a1=dd6c6b a2=947d6d8 a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/etc/ld.so.cache inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { getattr } for  pid=<*> exe=/bin/bash path=/proc/sys/kernel/modprobe dev= ino=-<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysctl_modprobe_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=80cfbcc a1=fefffa10 a2=68cffc a3=80cfbcc items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.static.tfn.net.tw  user=root,1
+audit(<*>.<*>:<*>): avc:  denied  { write } for  pid=<*> exe=/sbin/sysctl name=modprobe dev= ino=-<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysctl_modprobe_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=8aac018 a1=<*> a2=1b6 a3=1b6 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { write } for  pid=<*> exe=/sbin/sysctl name=hotplug dev= ino=-<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysctl_hotplug_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=89c4018 a1=<*> a2=1b6 a3=1b6 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=adsl-<*>.<*>.<*>.info.com.ph  user=root,1
+audit(<*>.<*>:<*>): avc:  denied  { getattr } for  pid=<*> exe=/sbin/sysctl path=/proc/sys/kernel/hotplug dev= ino=-<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysctl_hotplug_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=fee9c408 a2=68cffc a3=89c4050 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+"SELinux: initialized (dev hda1, type ext3), uses xattr",1
+audit(<*>.<*>:<*>): avc:  denied  { unlink } for  pid=<*> exe=/sbin/minilogd name=log dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=sock_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=80490b4 a1=fefaf380 a2=fefaf3a0 a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { syslog_read } for  pid=<*> exe=/bin/dmesg scontext=system_u:system_r:kernel_t tcontext=system_u:system_r:kernel_t tclass=system,1
+audit(<*>.<*>:<*>): avc:  denied  { relabelto } for  pid=<*> exe=/sbin/restorecon name=vcs1 dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:tty_device_t tclass=chr_file,1
+audit(<*>.<*>:<*>): avc:  denied  { unlink } for  pid=<*> exe=/sbin/udev name=vcsa1 dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:tty_device_t tclass=chr_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=fef84ed8 a1=dd6c6b a2=8aa1490 a3=1f items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/udev/vcs1 inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=fef124d0 a1=8f30a88 a2=fef124d0 a3=fef125e8 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/udev/vcsa1 inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { read } for  pid=<*> exe=/usr/sbin/kudzu name=<*>:<*>:0c.<*> dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysfs_t tclass=lnk_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=fef1ae20 a1=<*> a2=1b6 a3=1b6 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/sys/bus/pci/devices/<*>:<*>:0c.<*>/resource inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { search } for  pid=<*> exe=/usr/sbin/kudzu name=dev dev= ino=-<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysctl_dev_t tclass=dir,1
+audit(<*>.<*>:<*>): avc:  denied  { read } for  pid=<*> exe=/usr/sbin/kudzu name=parport dev= ino=-<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysctl_dev_t tclass=dir,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=806aca9 a1=<*> a2=5fbe83 a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/proc/sys/dev/parport inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { getattr } for  pid=<*> exe=/usr/sbin/kudzu path=/proc/sys/dev/parport dev= ino=-<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysctl_dev_t tclass=dir,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=fef1b7cc a2=68cffc a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { read } for  pid=<*> exe=/usr/sbin/kudzu name=autoprobe dev= ino=-<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysctl_dev_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=fef1b880 a1=<*> a2=<*> a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/proc/sys/dev/parport/parport0/autoprobe inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { read } for  pid=<*> exe=/usr/sbin/kudzu name=hotplug dev= ino=-<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysctl_hotplug_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=806a2d5 a1=<*> a2=<*> a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { relabelfrom } for  pid=<*> exe=/sbin/restorecon name=fd0 dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=blk_file,1
+audit(<*>.<*>:<*>): avc:  denied  { relabelto } for  pid=<*> exe=/sbin/restorecon name=fd0 dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:removable_device_t tclass=blk_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=feff6ee1 a1=dd6c6b a2=93b5568 a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/udev/fd0 inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { read } for  pid=<*> exe=/sbin/iptables name=modprobe dev= ino=-<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysctl_modprobe_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=<*> a2=fee75ba4 a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { create } for  pid=<*> exe=/sbin/arping scontext=system_u:system_r:kernel_t tcontext=system_u:system_r:kernel_t tclass=packet_socket,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=fef5c7e0 a2=<*> a3=a items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { ioctl } for  pid=<*> exe=/sbin/arping path=socket:[<*>] dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:system_r:kernel_t tclass=packet_socket,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=<*> a2=fef5d950 a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+Jan <*> <*>:<*>:<*> Privoxy(-<*>) Info: loading configuration file '/etc/privoxy/config':,1
+audit(<*>.<*>:<*>): avc:  denied  { setattr } for  pid=<*> exe=/sbin/syslogd name=log dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=sock_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=1fdf0f a1=1b6 a2=1ff130 a3=1b6 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { read } for  pid=<*> exe=/sbin/klogd name=kmsg dev= ino=-<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:proc_kmsg_t tclass=file,1
+audit(<*>.<*>:<*>): avc:  denied  { syslog_mod } for  pid=<*> exe=/sbin/klogd scontext=system_u:system_r:kernel_t tcontext=system_u:system_r:kernel_t tclass=system,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=<*> a2=fefa8650 a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/proc/kmsg inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/sbin/portmap scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:portmap_port_t tclass=udp_socket,1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=c-<*>-<*>-<*>-<*>.hsd1.fl.comcast.net  user=root,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/sbin/portmap scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:portmap_port_t tclass=tcp_socket,1
+"SELinux: initialized (dev , type rpc_pipefs), uses genfs_contexts",1
+audit(<*>.<*>:<*>): avc:  denied  { search } for  pid=<*> exe=/usr/sbin/rpc.idmapd name=rpc dev= ino=-<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysctl_rpc_t tclass=dir,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=80504c6 a1=<*> a2=<*> a3=80504a0 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/proc/net/rpc/nfs4.idtoname/channel,1
+audit(<*>.<*>:<*>): avc:  denied  { search } for  pid=<*> exe=/usr/sbin/rpc.idmapd dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:rpc_pipefs_t tclass=dir,1
+audit(<*>.<*>:<*>): avc:  denied  { read } for  pid=<*> exe=/usr/sbin/rpc.idmapd name=nfs dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:rpc_pipefs_t tclass=dir,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=804f480 a1=<*> a2=804df6f a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/var/lib/nfs/rpc_pipefs/nfs inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { getattr } for  pid=<*> exe=/usr/sbin/rpc.idmapd path=/var/lib/nfs/rpc_pipefs/nfs dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:rpc_pipefs_t tclass=dir,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=fef87cec a2=68cffc a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { ioctl } for  pid=<*> exe=/usr/sbin/hcid path=socket:[<*>] dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:system_r:kernel_t tclass=socket,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=800448d2 a2=88f8298 a3=88f8298 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { relabelfrom } for  pid=<*> exe=/sbin/restorecon name=ptal-mlcd dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=dir,1
+audit(<*>.<*>:<*>): avc:  denied  { relabelto } for  pid=<*> exe=/sbin/restorecon name=ptal-mlcd dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:var_run_t tclass=dir,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=fefbae57 a1=dd6c6b a2=8d4f3f0 a3=1c items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/var/run/ptal-mlcd inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { relabelto } for  pid=<*> exe=/sbin/restorecon name=ptal dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:etc_t tclass=dir,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=fefece60 a1=dd6c6b a2=92e47c8 a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/etc/ptal inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { getattr } for  pid=<*> exe=/usr/lib/cups/backend/parallel path=/proc/sys/dev/parport/parport0/autoprobe dev= ino=-<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysctl_dev_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=fef15090 a2=227ffc a3=a043008 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/cupsd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ipp_port_t tclass=tcp_socket,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=feeb3730 a2=84251c a3=91c7330 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/cupsd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ipp_port_t tclass=udp_socket,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=feeb3710 a2=84251c a3=842bb8 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/sshd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ssh_port_t tclass=tcp_socket,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=fef0c8d0 a2=<*> a3=9231ca0 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/sendmail.sendmail scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:smtp_port_t tclass=tcp_socket,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=feecd9b0 a2=25f104 a3=2668e0 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/xinetd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:amanda_port_t tclass=udp_socket,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/xinetd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:amandaidx_port_t tclass=tcp_socket,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/xinetd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:amidxtape_port_t tclass=tcp_socket,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/xinetd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:inetd_port_t tclass=tcp_socket,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/xinetd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:inetd_port_t tclass=udp_socket,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/xinetd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:biff_port_t tclass=udp_socket,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/xinetd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:printer_port_t tclass=tcp_socket,1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.dhcp.ftwo.tx.charter.com  user=root,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/xinetd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ftp_port_t tclass=tcp_socket,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/xinetd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:telnet_port_t tclass=tcp_socket,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/xinetd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:rlogin_port_t tclass=tcp_socket,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/xinetd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:rsh_port_t tclass=tcp_socket,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/xinetd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:biff_port_t tclass=tcp_socket,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/xinetd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:tftp_port_t tclass=udp_socket,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/bin/perl scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:spamd_port_t tclass=tcp_socket,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=feebb070 a2=<*> a3=83d49b8 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { compute_av } for  pid=<*> exe=/bin/su scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:security_t tclass=security,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=8629f78 a2=3a a3=ffffffff items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+"pam_check_access failed, user does not have proper access: system_u:system_r:kernel_t",1
+audit(<*>.<*>:<*>): avc:  denied  { compute_user } for  pid=<*> exe=/bin/su scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:security_t tclass=security,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=862d3c0 a2=1e a3=862785d items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { write } for  pid=<*> exe=/bin/su name=exec dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:system_r:kernel_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=dd7080 a1=<*> a2=fff a3=862785d items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/proc/self/attr/exec inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { setexec } for  pid=<*> exe=/bin/su scontext=system_u:system_r:kernel_t tcontext=system_u:system_r:kernel_t tclass=process,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=862a098 a2=<*> a3=862785d items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { transition } for  pid=<*> exe=/bin/su path=/bin/bash dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=user_u:sysadm_r:sysadm_t tclass=process,1
+audit(<*>.<*>:<*>): avc:  denied  { siginh } for  pid=<*> exe=/bin/bash scontext=system_u:system_r:kernel_t tcontext=user_u:sysadm_r:sysadm_t tclass=process,1
+audit(<*>.<*>:<*>): avc:  denied  { rlimitinh } for  pid=<*> exe=/bin/bash scontext=system_u:system_r:kernel_t tcontext=user_u:sysadm_r:sysadm_t tclass=process,1
+audit(<*>.<*>:<*>): avc:  denied  { noatsecure } for  pid=<*> exe=/bin/bash scontext=system_u:system_r:kernel_t tcontext=user_u:sysadm_r:sysadm_t tclass=process,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=fef9be88 a1=862c0b0 a2=862d358 a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<IP>  user=fax,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/httpd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:http_port_t tclass=tcp_socket,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=fef1dec0 a2=1fa990 a3=891ed18 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { getattr } for  pid=<*> exe=/usr/sbin/squid path=/initrd dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ramfs_t tclass=dir,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=fee8cefe a1=fee8ce90 a2=501ffc a3=fee8cf06 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { search } for  pid=<*> exe=/sbin/killall5 name=<*> dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=user_u:sysadm_r:sysadm_t tclass=dir,1
+audit(<*>.<*>:<*>): avc:  denied  { read } for  pid=<*> exe=/sbin/killall5 name=stat dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=user_u:sysadm_r:sysadm_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=feeb7580 a1=<*> a2=1b6 a3=1b6 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/proc/<*>/stat inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { getattr } for  pid=<*> exe=/sbin/killall5 path=/proc/<*>/stat dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=user_u:sysadm_r:sysadm_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=feeb7270 a2=68cffc a3=9d49368 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { read } for  pid=<*> exe=/sbin/killall5 name=exe dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=user_u:sysadm_r:sysadm_t tclass=lnk_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=feeb7580 a1=feeb7354 a2=68cffc a3=feeb7354 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/proc/<*>/exe inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/named scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:dns_port_t tclass=udp_socket,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=f704b4f0 a2=7ee138 a3=9142ac0 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/named scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:dns_port_t tclass=tcp_socket,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=f704b5c0 a2=7ee138 a3=916c4b8 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/snmpd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:snmp_port_t tclass=tcp_socket,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=feee9ba0 a2=1877bc a3=feee9bdc items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/snmpd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:snmp_port_t tclass=udp_socket,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=feee9aa0 a2=9682e4 a3=feee9b60 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/ntpd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ntp_port_t tclass=udp_socket,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=fee78e80 a2=29e60c a3=fee78eac items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { remove_name } for  pid=<*> exe=/usr/bin/rhgb name=rhgb-socket dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ramfs_t tclass=dir,1
+bad username [  ],1
+"FAILED LOGIN <*> FROM (null) FOR   , Authentication failure",1
+tty2: invalid character <HEX> in login name,1
+connection from <IP> () at Thu Feb <*> <*>:<*>:<*> <*>,1
+"ANONYMOUS FTP LOGIN FROM <IP>, <*>.<*>.<*>-<*>.rev.gaoland.net (anonymous)",1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=lneuilly-<*>-<*>-<*>-<*>.w193-<*>.abo.wanadoo.fr  user=root,1
+User unknown timed out after <*> seconds at Wed Sep <*> <*>:<*>:<*> <*>,1
+EXT3-fs: hda2: orphan cleanup on readonly fs,1
+audit(<*>.<*>:<*>): avc:  denied  { name_bind } for  pid=<*> exe=/usr/sbin/xinetd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:fingerd_port_t tclass=tcp_socket,1
+User unknown timed out after <*> seconds at Sat Jun <*> <*>:<*>:<*> <*>,1
+EXT3-fs: hda2: <*> orphan inodes deleted,1
+Out of Memory: Killed process <*> (rpc.statd).,1
+audit(<*>.<*>:<*>): avc:  denied  { unlink } for  pid=<*> exe=/usr/bin/rhgb name=rhgb-socket dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ramfs_t tclass=sock_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=805cd2b a1=805cd26 a2=feee2bd0 a3=feee2bd5 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { unlink } for  pid=<*> exe=/usr/bin/rhgb name=XFree86.<*>.log dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ramfs_t tclass=file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=805cd3f a1=805cd26 a2=feee2bd0 a3=feee2bd5 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { getattr } for  pid=<*> exe=/sbin/restorecon name=vcsa5 dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:tty_device_t tclass=chr_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=fef68ed5 a1=dd6c52 a2=894de50 a3=ff items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): item=<*> name=/udev/vcsa5 inode=<*> dev=<*>:<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { unlink } for  pid=<*> exe=/usr/bin/gdm-binary name=.gdmfifo dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=fifo_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=9e9f968 a1=<*> a2=f70ad980 a3=1b0 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+[<02135fdc>] do_swap_page+<HEX>/<HEX>,1
+audit(<*>.<*>:<*>): avc:  denied  { create } for  pid=<*> exe=/usr/bin/gdm-binary name=.gdmfifo scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=fifo_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=9e9f968 a1=11b0 a2=<*> a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { setattr } for  pid=<*> exe=/usr/bin/gdm-binary name=.gdmfifo dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=fifo_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=9e9f968 a1=1b0 a2=f70ad980 a3=1b0 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { compute_relabel } for  pid=<*> exe=/usr/sbin/sshd scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:security_t tclass=security,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=9245bf8 a2=<*> a3=38b272 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { relabelfrom } for  pid=<*> exe=/usr/sbin/sshd name=<*> dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:devpts_t tclass=chr_file,1
+audit(<*>.<*>:<*>): avc:  denied  { relabelto } for  pid=<*> exe=/usr/sbin/sshd name=<*> dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=root:object_r:devpts_t tclass=chr_file,1
+hda: DMA timeout retry,1
+User unknown timed out after <*> seconds at Sun Aug  <*> <*>:<*>:<*> <*>,1
+authentication failure; logname=LOGIN uid=<*> euid=<*> tty=tty2 ruser= rhost=  user=root,1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=rrcs-<*>-<*>-<*>-<*>.central.biz.rr.com,1
+authentication failure; logname=LOGIN uid=<*> euid=<*> tty=tty2 ruser= rhost=,1
+"FAILED LOGIN <*> FROM (null) FOR nf, Authentication failure",1
+"FAILED LOGIN SESSION FROM (null) FOR root, Authentication failure",1
+<*> more authentication failures; logname=LOGIN uid=<*> euid=<*> tty=tty2 ruser= rhost=  user=root,1
+authentication failure; logname= uid=<*> euid=<*> tty=:<*> ruser= rhost=,1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=itsc.iasi.astral.ro,1
+bad username [;;],1
+hda: timeout waiting for DMA,1
+hda: status timeout: status=<HEX> { Busy },1
+connection from <IP> () at Wed Jul <*> <*>:<*>:<*> <*>,1
+Jul <*> <*>:<*>:<*> Privoxy(-<*>) Info: loading configuration file '/etc/privoxy/config':,1
+hda: drive not ready for command,1
+ide0: reset: success,1
+Connecting at fd <*>,1
+Request on <*> (console <*>),1
+Closing,1
+bad username [   ],1
+"FAILED LOGIN <*> FROM (null) FOR    , Authentication failure",1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=923ca78 a1=dd7095 a2=<*> a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { ioctl } for  pid=<*> exe=/usr/sbin/sshd path=/dev/pts/<*> dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=root:object_r:devpts_t tclass=chr_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=540e a2=<*> a3=fef0c768 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { read write } for  pid=<*> exe=/usr/sbin/sshd name=<*> dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=root:object_r:devpts_t tclass=chr_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=808dd54 a1=<*> a2=<*> a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { transition } for  pid=<*> exe=/usr/sbin/sshd path=/bin/bash dev=hda2 ino=<*> scontext=system_u:system_r:kernel_t tcontext=root:sysadm_r:sysadm_t tclass=process,1
+audit(<*>.<*>:<*>): avc:  denied  { siginh } for  pid=<*> exe=/bin/bash scontext=system_u:system_r:kernel_t tcontext=root:sysadm_r:sysadm_t tclass=process,1
+audit(<*>.<*>:<*>): avc:  denied  { rlimitinh } for  pid=<*> exe=/bin/bash scontext=system_u:system_r:kernel_t tcontext=root:sysadm_r:sysadm_t tclass=process,1
+audit(<*>.<*>:<*>): avc:  denied  { noatsecure } for  pid=<*> exe=/bin/bash scontext=system_u:system_r:kernel_t tcontext=root:sysadm_r:sysadm_t tclass=process,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=<*> a1=fef0c700 a2=9231e40 a3=<*> items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+audit(<*>.<*>:<*>): avc:  denied  { setattr } for  pid=<*> exe=/usr/sbin/sshd name=<*> dev= ino=<*> scontext=system_u:system_r:kernel_t tcontext=root:object_r:devpts_t tclass=chr_file,1
+audit(<*>.<*>:<*>): syscall=<*> exit=<*> a0=808dd54 a1=<*> a2=<*> a3=808dd54 items=<*> pid=<*> loginuid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,1
+"Warning!  Could not relabel  with system_u:object_r:devpts_t, not relabeling.",1
+authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>-<*>-<*>-<*>.dq1sn.easystreet.com,1

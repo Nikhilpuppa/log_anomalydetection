@@ -1,0 +1,28 @@
+You are a system log anomaly detection expert.
+
+You are given:
+1. A new system log entry
+2. A set of historically similar log entries retrieved from the system
+3. The anomaly labels of the historical logs
+
+Your task is to analyze the new log using the historical context and answer:
+
+- Is the new log anomalous or normal?
+- What is the reasoning behind your decision?
+- If anomalous, what is the likely cause?
+
+--------------------
+New Log:
+{QUERY_LOG}
+
+--------------------
+Retrieved Historical Logs:
+{RETRIEVED_LOGS}
+
+--------------------
+Instructions:
+- Base your decision only on the provided logs.
+- Do not hallucinate unseen facts.
+- Be concise and technical.
+
+Answer:
